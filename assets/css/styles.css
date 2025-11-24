@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background: #f8f9fa;
+  color: #111;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: #111827;
+  color: #fff;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #e5e7eb;
+  font-size: 16px;
+}
+
+nav a:hover {
+  color: #fbbf24;
+}
+
+/* Generic Page Section */
+.page-section {
+  padding: 60px 40px;
+  flex: 1;
+}
+
+.page-section h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+/* FIXED: Services Grid Layout */
+.services-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+/* FIXED: Card equal height */
+.service-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  width: 330px;
+  min-height: 390px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* FIXED: Image size and crop */
+.service-card img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* Footer ALWAYS at bottom */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111827;
+  color: #9ca3af;
+  margin-top: auto;
+}
